@@ -303,7 +303,7 @@ export default function FormParticipantes() {
             <span className="text-4xl">🎁</span>
           </div>
           <h1 className="text-3xl font-bold bg-gradient-to-r from-rose-600 to-amber-600 bg-clip-text text-transparent">
-            Amigo Secreto
+            Amigo Secreto dos Messias
           </h1>
           <p className="text-gray-500 mt-2">
             Adicione os participantes e realize o sorteio
